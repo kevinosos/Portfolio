@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Kevin Osama, computer engineering student and early-career web developer in Cairo. Selected web apps and websites.">
 <title>Kevin Osama – Web Development Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,31 +43,13 @@ dt{opacity:.65}dd{margin:0;font-weight:500}
 .steady{background:#f6f1ea;color:#1f1a1a;border:1px solid #e3d6d4}
 .steady h2{color:#4a1d27}
 .steady .built{background:#eadfe0;border-radius:.75rem;padding:1rem 1.25rem;margin-top:1.5rem;font-size:.95rem}
-.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
-.phone{background:#fff;border:1px solid #ddd5cf;border-radius:1rem;padding:.7rem;font-size:.72rem;color:#1f1a1a;min-height:15rem}
-.seg{display:flex;background:#eceae3;border-radius:99px;padding:2px;margin-bottom:.7rem}
-.seg span{flex:1;text-align:center;padding:.25rem 0;border-radius:99px;color:#777}
-.seg .on{background:#4a1d27;color:#fff}
-.phone .big{font:400 1.7rem Fraunces,serif;color:#4a1d27;line-height:1}
-.phone small{display:block;color:#777;margin-top:.25rem}
-.bar{height:6px;background:#e4e1da;border-radius:9px;margin:.6rem 0}
-.ring{width:3.2rem;height:3.2rem;border-radius:50%;border:5px solid #e4e1da;margin:.6rem 0}
-/* Prime Metal */
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;align-items:start}
+.shots img,.wide img{display:block;width:100%;height:auto;border-radius:1rem;border:1px solid rgba(128,128,128,.3);background:#fff}
 .prime{background:#0d1626;color:#eef2f8}
-.prime .mock{background:#16233a;border-radius:.9rem;padding:1.5rem}
-.prime .mock b{display:block;font:600 1.55rem/1.15 "DM Sans",sans-serif;margin:.5rem 0 1rem}
-.prime .btn{display:inline-block;background:#fff;color:#0d1626;padding:.5rem 1rem;font-size:.85rem;font-weight:700}
-.prime .cols{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.25rem;font-size:.85rem}
-.prime .cols span{background:#eef2f8;color:#0d1626;border-radius:.5rem;padding:.7rem}
-/* Timepiece */
 .time{background:#1f3328;color:#eef0e8}
 .time .tag{color:#e6b455}
-.time .mock{background:#f4f3ee;color:#1d2a22;border-radius:.9rem;display:grid;grid-template-columns:7rem 1fr;min-height:14rem;overflow:hidden}
-.time .side{background:#e8e7df;padding:1rem;font-size:.78rem;line-height:2}
-.time .main{padding:1.25rem}
-.time .main h3{font-size:1.4rem}
-.time .drop{margin-top:1rem;border:1.5px dashed #b9bdae;border-radius:.7rem;padding:1.4rem;text-align:center;font-size:.85rem}
-.time .drop span{display:inline-block;margin-top:.5rem;background:#3f6a50;color:#fff;border-radius:.4rem;padding:.3rem .8rem}
+.demo{margin:1.5rem 0 0;font-weight:500}
+.demo a{text-underline-offset:.25em}
 /* Process */
 .how{padding:clamp(3rem,7vw,5rem) 0}
 .how h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:2rem}
@@ -78,8 +61,11 @@ dt{opacity:.65}dd{margin:0;font-weight:500}
 .cta{background:var(--ink);color:var(--bg);border-radius:1.25rem;padding:clamp(2rem,5vw,3.5rem);margin-bottom:3rem}
 .cta h2{font-size:clamp(2rem,4.5vw,3.25rem)}
 .cta p{margin:1rem 0 0;font-size:1.15rem}
+.cta .links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.cta .links a{display:inline-block;padding:.6rem 1.2rem;border:1.5px solid currentColor;border-radius:99px;font-weight:500;text-decoration:none}
+.cta .links a:hover{background:var(--bg);color:var(--ink)}
 footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;font-size:.9rem;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
-@media(max-width:34rem){nav{display:none}.phones{grid-template-columns:1fr}.phone{min-height:0}}
+@media(max-width:34rem){nav{display:none}.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.6rem;padding-bottom:.4rem}.shots img{flex:0 0 72%;width:72%;scroll-snap-align:start}}
 </style>
 </head>
 <body>
@@ -104,12 +90,9 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;font-size:.9rem;co
     <p class="lead"><em>Small rituals, quiet progress, every day.</em> A habit and daily routine tracker that helps users organize recurring routines, record daily progress, and review weekly consistency.</p>
     <dl><dt>Daily view</dt><dd>See planned rituals and what remains today</dd><dt>Weekly progress</dt><dd>Review consistency across the week</dd><dt>Habit matrix</dt><dd>Record daily check-ins across the month</dd><dt>Role</dt><dd>Web app developer</dd><dt>Type</dt><dd>Personal project (unpaid)</dd><dt>Timeline</dt><dd>Sep – Nov 2026</dd></dl>
     <div class="built"><b>Built with</b> Supabase (login, database, reminder function), web push reminders, installable web app, hosted on Vercel. Designed with Stitch; built with an AI-assisted workflow.</div>
+    <p class="demo"><a href="https://steady-app-amber.vercel.app/" target="_blank" rel="noopener">View live demo ↗</a></p>
   </div>
-  <div class="phones" aria-label="Steady app screens">
-    <div class="phone"><div class="seg"><span class="on">Day</span><span>Week</span><span>Habits</span></div><b>Monday, November 16</b><small>A disciplined mind, a tranquil day.</small><div class="ring"></div><small>0 of 3 planned · 3 left to go</small></div>
-    <div class="phone"><div class="seg"><span>Day</span><span class="on">Week</span><span>Habits</span></div><small>Nov 15 – Nov 21</small><div class="big">0%</div><small>of this week’s tasks and habits done</small><div class="bar"></div><small>5 days left in this week</small></div>
-    <div class="phone"><div class="seg"><span>Day</span><span>Week</span><span class="on">Habits</span></div><small>November 2026</small><div class="big">0%</div><small>0 / 6 rituals fulfilled this cycle</small><div class="bar"></div><b>Active ledger</b><small>Daily record across the month</small></div>
-  </div>
+  <div class="shots" aria-label="Steady app screens"><img src="images/steady-day.jpg" alt="Steady daily view showing today’s planned rituals and progress" width="560" height="645" loading="lazy"><img src="images/steady-week.jpg" alt="Steady weekly view with completion summary and day-by-day cards" width="560" height="645" loading="lazy"><img src="images/steady-habits.jpg" alt="Steady habits matrix with weekly summary and add-habit form" width="560" height="635" loading="lazy"></div>
 </article>
 
 <article class="panel prime" id="prime">
@@ -117,13 +100,9 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;font-size:.9rem;co
     <p class="kind">Website</p>
     <h2>Prime Metal</h2>
     <p class="lead">A B2B website presenting Prime Metal’s tinplate products and processing capabilities, with clear paths to company information and quote requests. A self-initiated, unpaid personal project, not client work.</p>
+    <p class="demo"><a href="https://prime-metal.ai.studio/" target="_blank" rel="noopener">View live demo ↗</a></p>
   </div>
-  <div class="mock" role="img" aria-label="Prime Metal website preview">
-    <small>Precision tinplate solutions, est. 2021</small>
-    <b>Precision Tinplate. Engineered for High-Speed Presses.</b>
-    <span class="btn">Discover our story</span>
-    <div class="cols"><span>Engineered precision, zero compromise</span><span>Compliance and standards</span></div>
-  </div>
+  <div class="shots" aria-label="Prime Metal website screens"><img src="images/prime-metal-home.jpg" alt="Prime Metal home page with tinplate positioning and calls to action" width="560" height="717" loading="lazy"><img src="images/prime-metal-capabilities.jpg" alt="Prime Metal capability cards" width="560" height="717" loading="lazy"><img src="images/prime-metal-company.jpg" alt="Prime Metal company overview, navigation, and standards section" width="560" height="717" loading="lazy"></div>
 </article>
 
 <article class="panel time" id="stockroom">
@@ -132,11 +111,9 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;font-size:.9rem;co
     <h2>Timepiece Stockroom</h2>
     <span class="tag">Experimental / incomplete</span>
     <p class="lead">An unfinished experiment exploring a workflow for matching watch photos with catalog entries and looking up product and branch-stock details. Experimental and incomplete: not a production recognition system, and no accuracy claims. Shown with local demo data.</p>
+    <p class="demo"><a href="https://timepiece-stockroom.vercel.app/" target="_blank" rel="noopener">View live demo ↗</a></p>
   </div>
-  <div class="mock" role="img" aria-label="Timepiece Stockroom prototype preview">
-    <div class="side"><b>Workspace</b><br>Scan a watch<br>Stockroom<br>Catalog</div>
-    <div class="main"><h3>Good morning. Local workspace.</h3><div class="drop">Photograph the dial and strap; we’ll search your reference collection.<br><span>Open camera</span></div></div>
-  </div>
+  <div class="wide"><img src="images/timepiece-stockroom.jpg" alt="Timepiece Stockroom prototype: scan a watch screen with demo data" width="1400" height="593" loading="lazy"></div>
 </article>
 </section>
 
@@ -152,7 +129,8 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;font-size:.9rem;co
 
 <section class="cta" id="contact">
   <h2>Have a project in mind?</h2>
-  <p>Send me a message here on Fiverr.</p>
+  <p>Let’s talk. I reply fastest by email or WhatsApp.</p>
+  <div class="links"><a href="mailto:kevinosama60@gmail.com">kevinosama60@gmail.com</a><a href="https://wa.me/201205064674" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/in/kevin-osama-1991b834b" target="_blank" rel="noopener">LinkedIn</a></div>
 </section>
 
 <footer><span>Kevin Osama · Web Development Portfolio</span><span>Cairo, Egypt</span></footer>
