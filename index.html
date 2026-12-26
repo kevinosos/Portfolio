@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Kevin Osama">
 <meta property="og:url" content="https://portfolio-kevo10.vercel.app/">
 <meta property="og:title" content="Kevin Osama – Web Development Portfolio">
-<meta property="og:description" content="Computer engineering student and web developer in Cairo. Selected web apps and websites: Steady, Prime Metal and Timepiece Stockroom.">
+<meta property="og:description" content="Computer engineering student and web developer in Cairo. Selected web apps and websites: El Salam barbershop booking, Steady, Prime Metal and Timepiece Stockroom.">
 <meta property="og:image" content="https://portfolio-kevo10.vercel.app/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kevin Osama – Web Development Portfolio">
-<meta name="twitter:description" content="Computer engineering student and web developer in Cairo. Selected web apps and websites: Steady, Prime Metal and Timepiece Stockroom.">
+<meta name="twitter:description" content="Computer engineering student and web developer in Cairo. Selected web apps and websites: El Salam barbershop booking, Steady, Prime Metal and Timepiece Stockroom.">
 <meta name="twitter:image" content="https://portfolio-kevo10.vercel.app/og-image.jpg">
 <meta name="twitter:image:alt" content="Kevin Osama – Good ideas deserve good software.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,6 +68,9 @@ dt{opacity:.65}dd{margin:0;font-weight:500}
 .shots img,.wide img{display:block;width:100%;height:auto;border-radius:1rem;border:1px solid rgba(128,128,128,.3);background:#fff}
 .prime{background:#0d1626;color:#eef2f8}
 .time{background:#1f3328;color:#eef0e8}
+.barber{background:#e2f1e9;color:#0d1c2e;border:1px solid #c3dfd0}
+.barber h2{color:#006948}
+.barber .built{background:#cfe7da;border-radius:.75rem;padding:1rem 1.25rem;margin-top:1.5rem;font-size:.95rem}
 .cafe{background:#2b1d16;color:#f6efe4}
 .time .tag{color:#e6b455}
 .demo{margin:1.5rem 0 0;font-weight:500}
@@ -94,7 +97,7 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;font-size:.9rem;co
 <div class="wrap">
 <header class="top">
   <a class="brand" href="#top"><span class="mark">K</span>Kevin Osama</a>
-  <nav aria-label="Primary"><a href="#cafe">Café site</a><a href="#steady">Steady</a><a href="#prime">Prime Metal</a><a href="#stockroom">Timepiece Stockroom</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Primary"><a href="#barber">Barber system</a><a href="#cafe">Café site</a><a href="#steady">Steady</a><a href="#prime">Prime Metal</a><a href="#stockroom">Timepiece Stockroom</a><a href="#contact">Contact</a></nav>
 </header>
 
 <section class="hero" id="top">
@@ -104,6 +107,18 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;font-size:.9rem;co
 </section>
 
 <section class="work" aria-label="Selected work">
+
+<article class="panel barber" id="barber">
+  <div>
+    <p class="kind">Full web app · for barbershops</p>
+    <h2>El Salam barber system</h2>
+    <span class="tag">Trial version</span>
+    <p class="lead">An Arabic booking system for a one-chair barbershop. Customers choose services, a day and a free time on their phone and get a ticket, with no account needed. The shop runs its day from a private dashboard.</p>
+    <dl><dt>Customers</dt><dd>Book, reschedule or cancel from a phone</dd><dt>Shop dashboard</dt><dd>Today’s bookings, expected income, and opening or closing times</dd><dt>No double bookings</dt><dd>The database rejects overlapping appointments</dd><dt>Staff security</dt><dd>Separate roles, device approval and an activity log</dd><dt>Role</dt><dd>Web app developer, with a teammate</dd><dt>Timeline</dt><dd>Dec 2026</dd></dl>
+    <div class="built"><b>Built with</b> Next.js, TypeScript, PostgreSQL and Supabase (staff login), hosted on Vercel. Built with an AI-assisted workflow. Screens show made-up customers.</div>
+  </div>
+  <div class="shots" aria-label="El Salam barber system screens"><img src="images/el-salam-services.jpg" alt="Choosing haircut and beard services in Arabic, with total time and price" width="560" height="1149" loading="lazy"><img src="images/el-salam-ticket.jpg" alt="Booking ticket with day, time, services and total price" width="560" height="1149" loading="lazy"><img src="images/el-salam-manager.jpg" alt="Shop dashboard with today’s bookings, next appointment and expected income" width="560" height="1149" loading="lazy"></div>
+</article>
 
 <article class="panel cafe" id="cafe">
   <div>
